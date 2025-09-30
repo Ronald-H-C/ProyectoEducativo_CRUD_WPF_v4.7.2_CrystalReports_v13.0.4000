@@ -1,0 +1,90 @@
+﻿<Window x:Class="Estilos.CambiarContrasena"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        mc:Ignorable="d"
+        Title="" Height="329" Width="497" WindowStyle="None" BorderBrush="#242424" BorderThickness="2" WindowStartupLocation="CenterScreen"
+        materialDesign:ColorZoneAssist.Mode="PrimaryLight">
+    <Window.Effect>
+        <DropShadowEffect Color="Black" BlurRadius="25" ShadowDepth="0"/>
+    </Window.Effect>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Título -->
+        <TextBlock Grid.Row="0" Text="Cambiar Contraseña" 
+                   FontSize="28" 
+                   FontWeight="Bold" 
+                   Foreground="DarkRed"
+                   HorizontalAlignment="Center" 
+                   Margin="0,0,0,20">
+            <TextBlock.Effect>
+                <DropShadowEffect Color="Black" BlurRadius="10" ShadowDepth="2"/>
+            </TextBlock.Effect>
+        </TextBlock>
+
+        <!-- Contraseña Actual -->
+        <PasswordBox Grid.Row="1" 
+                     materialDesign:HintAssist.Hint="Contraseña Actual" 
+                     Style="{StaticResource MaterialDesignFloatingHintPasswordBox}"
+                     Margin="0,0,0,10"
+                     Foreground="White"
+                     x:Name="PasswordActualBox"
+                     Background="#333333"
+                     BorderBrush="White"/>
+
+        <!-- Nueva Contraseña -->
+        <PasswordBox Grid.Row="2" 
+                     materialDesign:HintAssist.Hint="Nueva Contraseña" 
+                     Style="{StaticResource MaterialDesignFloatingHintPasswordBox}"
+                     Margin="0,0,0,10"
+                     x:Name="NuevaPasswordBox"
+                     Foreground="White"
+                     Background="#333333"
+                     BorderBrush="White"/>
+
+        <!-- Confirmar Nueva Contraseña -->
+        <PasswordBox Grid.Row="3" 
+                     materialDesign:HintAssist.Hint="Confirmar Nueva Contraseña" 
+                     Style="{StaticResource MaterialDesignFloatingHintPasswordBox}"
+                     Margin="0,0,0,20"
+                     x:Name="ConfirmarPasswordBox"
+                     Foreground="White"
+                     Background="#333333"
+                     BorderBrush="White"/>
+
+        <!-- Botones -->
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Cancelar" Width="120" x:Name="btnCancelar" Margin="10"
+                    Style="{StaticResource MaterialDesignRaisedButton}" 
+                    Background="darkred"
+                    Foreground="White"
+                    BorderBrush="White"
+                    BorderThickness="2" Click="btnCancelar_Click">
+                <Button.Effect>
+                    <DropShadowEffect Color="Black" BlurRadius="10" ShadowDepth="2"/>
+                </Button.Effect>
+            </Button>
+
+            <Button Content="Guardar" Width="120" x:Name="btnGuardar" Margin="10"
+                    Style="{StaticResource MaterialDesignRaisedButton}" 
+                    Background="darkred"
+                    Foreground="White"
+                    BorderBrush="White"
+                    BorderThickness="2" Click="btnGuardar_Click">
+                <Button.Effect>
+                    <DropShadowEffect Color="Black" BlurRadius="10" ShadowDepth="2"/>
+                </Button.Effect>
+            </Button>
+        </StackPanel>
+    </Grid>
+</Window>

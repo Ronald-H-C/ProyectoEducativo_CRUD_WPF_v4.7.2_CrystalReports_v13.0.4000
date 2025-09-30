@@ -1,0 +1,8 @@
+C:\Users\Erik\source\repos\Estilos - copia\DAO\bin\Debug\DAO.dll
+C:\Users\Erik\source\repos\Estilos - copia\DAO\bin\Debug\DAO.pdb
+C:\Users\Erik\source\repos\Estilos - copia\DAO\bin\Debug\MySql.Data.dll
+C:\Users\Erik\source\repos\Estilos - copia\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+C:\Users\Erik\source\repos\Estilos - copia\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+C:\Users\Erik\source\repos\Estilos - copia\DAO\obj\Debug\DAO.csproj.Up2Date
+C:\Users\Erik\source\repos\Estilos - copia\DAO\obj\Debug\DAO.dll
+C:\Users\Erik\source\repos\Estilos - copia\DAO\obj\Debug\DAO.pdb

@@ -1,0 +1,7 @@
+﻿<FileList>
+  <File Reference = "C1.WPF.RichTextBox.4.6.2.dll">
+    <ToolboxItems UIFramework="WPF" VSCategory="C1 WPF Controls(4.0)" BlendCategory="C1 WPF Controls(4.0)">
+      <Item Type="C1.WPF.RichTextBox.C1RichTextBox" />
+    </ToolboxItems>
+  </File>
+</FileList>

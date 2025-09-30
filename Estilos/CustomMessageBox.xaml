@@ -1,0 +1,31 @@
+﻿<Window x:Class="Estilos.CustomMessageBox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mensaje" Height="200" Width="400" 
+        WindowStartupLocation="CenterScreen" 
+        WindowStyle="None" 
+        AllowsTransparency="True"
+        Background="Transparent">
+    <Grid>
+        <Border Background="Transparent" BorderBrush="#FF007ACC" BorderThickness="2" CornerRadius="10">
+            <Grid>
+                <Grid.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#8B0000" Offset="0.0"/>
+                        <!-- Rojo Oscuro -->
+                        <GradientStop Color="#FF0000" Offset="0.5"/>
+                        <!-- Rojo Claro -->
+                        <GradientStop Color="#000000" Offset="1.0"/>
+                        <!-- Negro -->
+                    </LinearGradientBrush>
+                </Grid.Background>
+                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="20">
+                    <TextBlock x:Name="MessageText" Text="Mensaje" Foreground="White" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    <Button Content="Aceptar" Width="80" Margin="10" Click="OkButton_Click" Background="#FF007ACC" Foreground="White" BorderBrush="#FF007ACC" BorderThickness="2"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
+
+

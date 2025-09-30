@@ -1,0 +1,58 @@
+﻿<Window x:Class="Estilos.Cajero"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+               xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="" Height="719" Width="1292" WindowStyle="None" BorderBrush="#242424" BorderThickness="2" WindowStartupLocation="CenterScreen"
+        materialDesign:ColorZoneAssist.Mode="PrimaryLight" Loaded="Window_Loaded">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Fila para la barra de cierre -->
+            <RowDefinition Height="*"/>
+            <!-- Fila para el contenido -->
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <!-- Columna para el menú -->
+            <ColumnDefinition Width="*"/>
+            <!-- Columna para el contenido principal -->
+        </Grid.ColumnDefinitions>
+
+        <!-- Barra de cierre en la parte superior de todo -->
+        <Grid Grid.Row="0" Grid.ColumnSpan="2" Height="30" Background="#242424">
+            <Button x:Name="btnClose" Background="Transparent" BorderBrush="Transparent" HorizontalAlignment="Right" Width="46" Click="btnClose_Click">
+                <materialDesign:PackIcon Kind="CloseBold" Foreground="White" FontWeight="ExtraBold" FontSize="10" Height="22" Width="33" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            </Button>
+        </Grid>
+
+        <!-- Menú lateral izquierdo -->
+        <StackPanel Grid.Row="1" Grid.Column="0" Background="#333333" Margin="0,0,10,0">
+            <Expander Header="Menú" Background="DarkRed" Foreground="White" FontWeight="Bold" HorizontalAlignment="Stretch">
+                <StackPanel>
+                    <Button Content="Gestionar Ventas" Background="#555555" Foreground="White" Margin="5" Height="30" Click="MenuButton_Click" Tag="Usuario"/>
+                    <Button Content="Gestionar Clientes" Background="#555555" Foreground="White" Margin="5" Height="30" Click="MenuButton_Click" Tag="Proveedor"/>
+                    <Button Content="Reportes de Ventas" Background="#555555" Foreground="White" Margin="5" Height="30" Click="MenuButton_Click" Tag="Categoría"/>
+                    <Button Content="Cambiar Contraseña" Background="#555555" Foreground="White" Margin="5" Height="30" Click="CambiarContrasena_Click" Tag="Producto"/>
+                </StackPanel>
+            </Expander>
+            <Expander Header="Reportes" Background="DarkRed" Foreground="White" FontWeight="Bold" HorizontalAlignment="Stretch">
+                <StackPanel>
+                    <Button x:Name="btnReporte1" Content="Reporte 1:" Background="#555555" Foreground="White" Margin="5" Height="30"   />
+                    <Button x:Name="btnReporte2" Content="Reporte 2:" Background="#555555" Foreground="White" Margin="5" Height="30" />
+                    <Button x:Name="btnReporte3" Content="Reportes 3:" Background="#555555" Foreground="White" Margin="5" Height="30" Click="btnReporte3_Click" />
+                </StackPanel>
+            </Expander>
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Vertical" Margin="10">
+            <!-- Título fijo -->
+            <TextBlock Text="CAJERO" FontSize="30" HorizontalAlignment="Center" Foreground="DarkRed" FontWeight="Bold" Margin="10"/>
+            <Label Content="" x:Name="lblMensaje" FontSize="20" HorizontalAlignment="Center" FontWeight="Bold" Margin="10"/>
+            
+        </StackPanel>
+    </Grid>
+
+</Window>

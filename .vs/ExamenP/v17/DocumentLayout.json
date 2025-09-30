@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|a:\\programacion\\examen_crud\\examen4to\\estilos\\custommessagebox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\custommessagebox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\estilos\\custommessagebox.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\custommessagebox.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\dao\\implementation\\reporteimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|solutionrelative:dao\\implementation\\reporteimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\estilos\\crystalreport3.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\crystalreport3.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\estilos\\reportegenerado3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\reportegenerado3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\dao\\model\\reporte3data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|solutionrelative:dao\\model\\reporte3data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\estilos\\reporte3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\reporte3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\estilos\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\dao\\model\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|solutionrelative:dao\\model\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\dao\\interfaces\\ireporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197C6D70-89E6-4FC6-B6BA-3307036BC52B}|DAO\\ExamenP.csproj|solutionrelative:dao\\interfaces\\ireporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\estilos\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6A282A3E-2D3D-4058-BDBD-4EC49B998259}|Estilos\\ExamenWPF.csproj|solutionrelative:estilos\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Session.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Model\\Session.cs",
+              "RelativeDocumentMoniker": "DAO\\Model\\Session.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Model\\Session.cs",
+              "RelativeToolTip": "DAO\\Model\\Session.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T12:13:34.124Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomMessageBox.xaml",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\CustomMessageBox.xaml",
+              "RelativeDocumentMoniker": "Estilos\\CustomMessageBox.xaml",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\CustomMessageBox.xaml",
+              "RelativeToolTip": "Estilos\\CustomMessageBox.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-29T21:59:10.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomMessageBox.xaml.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\CustomMessageBox.xaml.cs",
+              "RelativeDocumentMoniker": "Estilos\\CustomMessageBox.xaml.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\CustomMessageBox.xaml.cs",
+              "RelativeToolTip": "Estilos\\CustomMessageBox.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T21:59:28.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReporteGenerado3.xaml.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\ReporteGenerado3.xaml.cs",
+              "RelativeDocumentMoniker": "Estilos\\ReporteGenerado3.xaml.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\ReporteGenerado3.xaml.cs",
+              "RelativeToolTip": "Estilos\\ReporteGenerado3.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T12:14:19.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReporteImpl.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Implementation\\ReporteImpl.cs",
+              "RelativeDocumentMoniker": "DAO\\Implementation\\ReporteImpl.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Implementation\\ReporteImpl.cs",
+              "RelativeToolTip": "DAO\\Implementation\\ReporteImpl.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T12:37:06.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IReporte.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Interfaces\\IReporte.cs",
+              "RelativeDocumentMoniker": "DAO\\Interfaces\\IReporte.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Interfaces\\IReporte.cs",
+              "RelativeToolTip": "DAO\\Interfaces\\IReporte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T02:24:19.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrystalReport3.rpt",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\CrystalReport3.rpt",
+              "RelativeDocumentMoniker": "Estilos\\CrystalReport3.rpt",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\CrystalReport3.rpt",
+              "RelativeToolTip": "Estilos\\CrystalReport3.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIdSURBVDhPpZJNaBNBFMf/M7ub2NhajSDiwS96CbY2BykojaD0oF5s0YPgQYReLHgpeNCLYv0AexNRb1VUAkJcPXgQEUG89BIaxI9gqzGxH6QmXTef3Wx2nJkmNev25g8ebx7z3n/ezBv8F4wx0lhK7j6fYo3lmowMhl35HoRA3XGk/YvYW\u002BsA2vCrUEIwu1hEJltwmeDc8V5Plx4BAaXEY4J7LxLSt4q4BBS6Eiq8oGm3nXHZ1VCkS9pgfxc62/0yT\u002BASaNRLIWE6ieHB3H1EZsMyVhUKTXU37Yo0RZFeVQiuL14D1tnooBtQcEwcSO9d7aoVdefw5yFC2GG\u002BDsa/OTj228LYwmXejYrkzxkUsqZMNG0TfZkexA99lHETUqlYJ0rV5YEPqfKOG7Glo3MGRSTkx2T4JNp2\u002BzGfmMf3JzNAHijHarJIfz\u002BN0wMh2QoduRrVL9x6NqrWzUt3hjfjYMiHV1NVWNHHCJAOoMof3OBOt10T8XD24kOiv0uynFFkp8ZTrPv8NNs3\u002BpXtifawUmWZWbU6q9l16Z\u002B\u002BTXrHOHHzDPP7ND6iNvSHAtjYrkLTNDzqfQleBIU/rDhdeI1Po4l7JpyqDSTSDoKdPmwLqqhaNdh2vbHrxXWhidcZ9mXBj3yJYr3Pwf7tBnL5HLZu2YRA4O/nERzp2yVrXQJiIhWrdsUwy92/lorZyURqLP4p/YZv/eBXLK9ktQL8AbhJ7xVosbKmAAAAAElFTkSuQmCC",
+              "WhenOpened": "2024-10-27T13:54:29.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Estilos\\MainWindow.xaml.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Estilos\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T12:03:14.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Reporte3.xaml.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\Reporte3.xaml.cs",
+              "RelativeDocumentMoniker": "Estilos\\Reporte3.xaml.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\Reporte3.xaml.cs",
+              "RelativeToolTip": "Estilos\\Reporte3.xaml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T12:11:33.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reporte3Data.cs",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Model\\Reporte3Data.cs",
+              "RelativeDocumentMoniker": "DAO\\Model\\Reporte3Data.cs",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\DAO\\Model\\Reporte3Data.cs",
+              "RelativeToolTip": "DAO\\Model\\Reporte3Data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T12:13:10.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\Login.xaml",
+              "RelativeDocumentMoniker": "Estilos\\Login.xaml",
+              "ToolTip": "A:\\PROGRAMACION\\EXAMEN_CRUD\\Examen4to\\Estilos\\Login.xaml",
+              "RelativeToolTip": "Estilos\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T02:12:10.276Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

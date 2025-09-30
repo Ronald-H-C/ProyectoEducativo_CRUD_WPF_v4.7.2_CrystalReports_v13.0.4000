@@ -1,0 +1,53 @@
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.csproj.AssemblyReference.cache
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\App.g.cs
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos_MarkupCompile.cache
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\Estilos.exe.config
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\Estilos.exe
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\Estilos.pdb
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\MaterialDesignColors.dll
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\MaterialDesignColors.pdb
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Erik\source\repos\Estilos\Estilos\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\MainWindow.baml
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\MainWindow.g.cs
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos_MarkupCompile.lref
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\App.baml
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.g.resources
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.Properties.Resources.resources
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.csproj.GenerateResource.cache
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.csproj.CoreCompileInputs.cache
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.csproj.Up2Date
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.exe
+C:\Users\Erik\source\repos\Estilos\Estilos\obj\Debug\Estilos.pdb
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.csproj.AssemblyReference.cache
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\MainWindow.baml
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\MainWindow.g.cs
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\App.g.cs
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos_MarkupCompile.cache
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos_MarkupCompile.lref
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.exe
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.pdb
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\Estilos.exe.config
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\Estilos.exe
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\Estilos.pdb
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\MaterialDesignColors.dll
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\MySql.Data.dll
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\MaterialDesignColors.pdb
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\App.baml
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.g.resources
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.Properties.Resources.resources
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.csproj.GenerateResource.cache
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.csproj.CoreCompileInputs.cache
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\obj\Debug\Estilos.csproj.Up2Date
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\DAO.dll
+C:\Users\Erik\source\repos\Estilos - copia\Estilos\bin\Debug\DAO.pdb
